@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\demo\module-template\middleware-message\layouts-decorator.adoc
+// Generated at: 2025-10-16T08:00:53.995Z
